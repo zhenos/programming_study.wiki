@@ -101,3 +101,8 @@ end
 ### 컨터롤러 메서드 안에서 뿌려주는 파일 형식 정의 하기 
 respond_to do |format| format.js // 또는 format.html 
 end
+
+### Action Model Serializers
+JSON형식으로 API에서 렌더해줄 떄 설정파일이 app/serializers/entry_serializer.rb 와 같은 식으로 존재한다면,
+보내기전에 해당파일의 설정을 적용해서 일정한 JSON포맷으로 강제 동기화 시켜준다. 
+
