@@ -18,7 +18,10 @@ git fix // 같은 수정에 대해서 여러번 하지 말고 한번에 처리�
 git rebase -i HEAD~10 // 현재 헤드로부터 과거 10개까지 합침
 
 ## 이미 푸쉬한 파일이나 디렉토리를 gitignore 설정하기
- git rm -r --cached . 
+ git rm -r --cached 해당 디렉토리먕
+
  git add .
+
  git commit -m 'Removed all files that are in the .gitignore' 
+
  git push origin master
